@@ -1,8 +1,6 @@
 # web_captcha_giai
 
 Hệ thống tự động giải mã CAPTCHA cho simulator **https://gialapcaptcha.web.app/**
-(phiên bản cuối **v2.0** — dựng lại toàn bộ sau khi site nâng cấp bỏ cơ chế
-đáp án phía trình duyệt khiến v1.x không còn dùng được).
 
 ## Cơ chế hoạt động (v2.0)
 
