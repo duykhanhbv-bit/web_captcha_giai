@@ -1,0 +1,9 @@
+# San pham sinh ra khi chay — khong dua vao git
+__pycache__/
+*.pyc
+_ocr_tmp.png
+*.log
+ket_qua/
+# Trang thai AI + tu lieu trang tri FB — giu o local, khong dua vao kho
+.agent/
+anh_dang_fb/
