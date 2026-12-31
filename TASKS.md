@@ -4,6 +4,20 @@
 - (hiện không có nhiệm vụ đang thực hiện)
 
 ## ✅ Nhiệm Vụ Đã Thực Hiện (Completed)
+### Dọn dẹp phiên bản cũ + đóng gói bản hoàn chỉnh để đẩy git
+- **Hoàn thành:** 31/12/2026 12:07
+- **Kết quả:** Xóa `giaima_v1.0.py`…`v1.5.py` (Drive từng restore lại v1.0 sau
+  khi xóa — đã xóa lại + stage cùng lúc), `_ocr_tmp.png`, `__pycache__/`. Repo
+  git mới, branch `main`, root commit `795f803` (7 tệp, 1829 dòng):
+  `giaima_v2.0.py`, `giaima.bat`, `grid_side.json`, `web.txt`, `README.md`,
+  `TASKS.md`, `.gitignore`. Danh tính commit (local repo): SolveCaptch
+  <duykhanhbv@gmail.com>.
+- **.gitignore:** loại `ket_qua/`, `*.log`, `__pycache__/`, `_ocr_tmp.png`,
+  `.agent/`, `anh_dang_fb/` ( các thư mục này vẫn giữ trên đĩa, không vào kho).
+- **Đã push:** repo PRIVATE https://github.com/duykhanhbv-bit/web_captcha_giai
+  (branch `main`, commit `795f803`) lúc 12:14 ngày 31/12/2026; local ==
+  origin/main, tree sạch.
+
 ### Tinh gọn đầu ra: đúng 1 ảnh ghép mỗi captcha (đề | thông báo thành công)
 - **Hoàn thành:** 31/12/2026 11:45
 - **Kết quả:** `giaima_v2.0.py` — mỗi captcha thành công chỉ lưu ĐÚNG 1 ảnh
